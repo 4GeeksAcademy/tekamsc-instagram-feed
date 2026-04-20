@@ -1,0 +1,14 @@
+.cabezal{
+    .contenedor-principal {
+    min-height: 500px; 
+    height: auto;      
+}
+}
+.boton{
+    margin-right: 80px;
+}
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
